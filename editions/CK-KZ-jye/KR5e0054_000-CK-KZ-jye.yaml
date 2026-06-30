@@ -1,0 +1,23 @@
+canonical_identifier: bkk:krp/KR5e0054/CK-KZ-jye/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 雲光集
+  edition:
+    short: CK-KZ-jye
+  date: '2015-08-29 02:10:02.048765'
+  source:
+    repository: kanripo
+    path: KR5e0054/KR5e0054_000.txt
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+hash: sha256:fee3dee77ab2a191392f124ecd3d5ed8700ec9519bc0fd53f0a034c11e05f237

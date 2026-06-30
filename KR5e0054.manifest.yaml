@@ -1,0 +1,95 @@
+canonical_identifier: bkk:krp/KR5e0054/v1
+canonical_location: https://kanripo.org/bkk/KR5e0054/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 雲光集
+  identifiers:
+    alt_id:
+    - DZ1152
+    - JY206
+  date: '2015-08-29 02:10:02.048765'
+  source:
+    repository: kanripo
+    path: KR5e0054
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+  base_edition: HFL
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: CK-KZ
+  label: 【重刊道藏輯要】
+- short: CK-KZ-jye
+- short: HFL
+  label: 【正統道藏・涵芬樓版】
+- short: YP-C
+  label: 【原版道藏輯要】
+- short: ZTDZ
+  label: 【正統道藏・三家本】
+- short: SJB
+assets:
+  parts:
+  - {seq: 0, filename: KR5e0054_000.yaml, hash: 'sha256:948c84f70e5697105e80515be18ab6e5dac6659d8c4a12dd0a7bcc9ea168d4ba'}
+  - {seq: 1, filename: KR5e0054_001.yaml, hash: 'sha256:93a5795ec80cebe8e33b66f51e449d5a8e3776779f95d2607da1350b3b8d4525'}
+  - {seq: 2, filename: KR5e0054_002.yaml, hash: 'sha256:1214877a00939870245bbe7529d594d292df73a94a9795951aed905ef5c5923c'}
+  - {seq: 3, filename: KR5e0054_003.yaml, hash: 'sha256:f329acd948d33e4e8d9487b035d8ab6db42f3cfaa272e9168b50d8911416d35d'}
+  - {seq: 4, filename: KR5e0054_004.yaml, hash: 'sha256:19cc8489a311bd8d8425d5fd670437f086181daa4228e8892839a842bf49d561'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR5e0054_001.markers.yaml, hash: 'sha256:b6601be12e1e4378c4e8c3e864e781611e594b455a6195c45a13a7792e2c4e67'}
+  - {seq: 2, role: markers, filename: assets/KR5e0054_002.markers.yaml, hash: 'sha256:cc786f8317e308983f919cd98cde6eec1af938e2564e7191a78e4af33c6165e8'}
+  - {seq: 3, role: markers, filename: assets/KR5e0054_003.markers.yaml, hash: 'sha256:1b616a875bf6800c2269511d3c1344e304bac4bacfff35cb0ce9ea462a3c9721'}
+  - {seq: 4, role: markers, filename: assets/KR5e0054_004.markers.yaml, hash: 'sha256:c57ac48704536a469e0ba228c0dd44756fefb7fef2b89e9aa898a43ba671dff5'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR5e0054_HFL_001-001a
+    span:
+    - body
+    - 0
+    - 7510
+  label: juan 001
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR5e0054_HFL_002-001a
+    span:
+    - body
+    - 0
+    - 8621
+  label: juan 002
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR5e0054_HFL_003-001a
+    span:
+    - body
+    - 0
+    - 6593
+  label: juan 003
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR5e0054_HFL_004-001a
+    span:
+    - body
+    - 0
+    - 7711
+  label: juan 004
+  type: section
+  level: 1
+hash: sha256:abee7f7fe0729689971302f21b013630157034dff5102fe4dabb0d566e362fd0
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
