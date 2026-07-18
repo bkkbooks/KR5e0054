@@ -181,6 +181,7 @@ markers:
   - {type: indent, offset: 241, content: 　　　, id: KR5e0054_krp_003-bkkind15}
   - {type: variant, offset: 241, length: 6, content: 贈畢道判二首, CK-KZ-jye: ''}
   - {type: punctuation, offset: 245, content: (, id: KR5e0054_krp_003-bkkpn1}
+  - {type: voice, offset: 245, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 247, content: ), id: KR5e0054_krp_003-bkkpn2}
   - {type: 'kr:newline', offset: 247, content: '
 
@@ -248,6 +249,7 @@ markers:
   - {type: indent, offset: 380, content: 　　　, id: KR5e0054_krp_003-bkkind17}
   - {type: variant, offset: 380, length: 4, content: 述懷五首, CK-KZ-jye: ''}
   - {type: punctuation, offset: 382, content: (, id: KR5e0054_krp_003-bkkpn3}
+  - {type: voice, offset: 382, length: 2, name: note, id: n2}
   - {type: punctuation, offset: 384, content: ), id: KR5e0054_krp_003-bkkpn4}
   - {type: 'kr:newline', offset: 384, content: '
 
@@ -745,6 +747,7 @@ markers:
   - {type: indent, offset: 1310, content: 　　　, id: KR5e0054_krp_003-bkkind34}
   - {type: variant, offset: 1310, length: 5, content: 復示衆二首, CK-KZ-jye: ''}
   - {type: punctuation, offset: 1313, content: (, id: KR5e0054_krp_003-bkkpn5}
+  - {type: voice, offset: 1313, length: 2, name: note, id: n3}
   - {type: punctuation, offset: 1315, content: ), id: KR5e0054_krp_003-bkkpn6}
   - {type: 'kr:newline', offset: 1315, content: '
 
@@ -792,6 +795,7 @@ markers:
   - {type: indent, offset: 1395, content: 　　　, id: KR5e0054_krp_003-bkkind35}
   - {type: variant, offset: 1395, length: 6, content: 早秋勉衆二首, CK-KZ-jye: ''}
   - {type: punctuation, offset: 1399, content: (, id: KR5e0054_krp_003-bkkpn7}
+  - {type: voice, offset: 1399, length: 2, name: note, id: n4}
   - {type: punctuation, offset: 1401, content: ), id: KR5e0054_krp_003-bkkpn8}
   - {type: 'kr:newline', offset: 1401, content: '
 
@@ -937,6 +941,7 @@ markers:
   - {type: variant, offset: 1627, length: 6, content: 勸衆助縁二首, CK-KZ-jye: ''}
   - {type: substitution, offset: 1630, original: 縁, replacement: 緣, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19870}}
   - {type: punctuation, offset: 1631, content: (, id: KR5e0054_krp_003-bkkpn9}
+  - {type: voice, offset: 1631, length: 2, name: note, id: n5}
   - {type: punctuation, offset: 1633, content: ), id: KR5e0054_krp_003-bkkpn10}
   - {type: 'kr:newline', offset: 1633, content: '
 
@@ -1869,6 +1874,7 @@ markers:
   - {type: indent, offset: 2913, content: 　　　, id: KR5e0054_krp_003-bkkind89}
   - {type: variant, offset: 2913, length: 11, content: 文登擇福地作丹霞觀二首, CK-KZ-jye: ''}
   - {type: punctuation, offset: 2922, content: (, id: KR5e0054_krp_003-bkkpn11}
+  - {type: voice, offset: 2922, length: 2, name: note, id: n6}
   - {type: punctuation, offset: 2924, content: ), id: KR5e0054_krp_003-bkkpn12}
   - {type: 'kr:newline', offset: 2924, content: '
 
@@ -2033,9 +2039,11 @@ markers:
       ', id: KR5e0054_krp_003-bkkkrnewl347}
   - {type: line-break, offset: 3159, content: '', id: KR5e0054_HFL_003-016b07}
   - {type: punctuation, offset: 3165, content: (, id: KR5e0054_krp_003-bkkpn13}
+  - {type: voice, offset: 3165, length: 2, name: note, id: n7}
   - {type: punctuation, offset: 3166, content: /, id: KR5e0054_krp_003-bkkpn14}
   - {type: punctuation, offset: 3167, content: ), id: KR5e0054_krp_003-bkkpn15}
   - {type: punctuation, offset: 3173, content: (, id: KR5e0054_krp_003-bkkpn16}
+  - {type: voice, offset: 3173, length: 2, name: note, id: n8}
   - {type: punctuation, offset: 3174, content: /, id: KR5e0054_krp_003-bkkpn17}
   - {type: punctuation, offset: 3175, content: ), id: KR5e0054_krp_003-bkkpn18}
   - {type: substitution, offset: 3177, original: 眞, replacement: 真, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19545}}
@@ -2044,10 +2052,12 @@ markers:
       ', id: KR5e0054_krp_003-bkkkrnewl348}
   - {type: line-break, offset: 3178, content: '', id: KR5e0054_HFL_003-016b08}
   - {type: punctuation, offset: 3181, content: (, id: KR5e0054_krp_003-bkkpn19}
+  - {type: voice, offset: 3181, length: 2, name: note, id: n9}
   - {type: punctuation, offset: 3182, content: /, id: KR5e0054_krp_003-bkkpn20}
   - {type: punctuation, offset: 3183, content: ), id: KR5e0054_krp_003-bkkpn21}
   - {type: substitution, offset: 3186, original: 縁, replacement: 緣, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19870}}
   - {type: punctuation, offset: 3189, content: (, id: KR5e0054_krp_003-bkkpn22}
+  - {type: voice, offset: 3189, length: 2, name: note, id: n10}
   - {type: punctuation, offset: 3190, content: /, id: KR5e0054_krp_003-bkkpn23}
   - {type: punctuation, offset: 3191, content: ), id: KR5e0054_krp_003-bkkpn24}
   - {type: 'kr:newline', offset: 3191, content: '
@@ -2316,6 +2326,7 @@ markers:
   - {type: indent, offset: 3590, content: 　　　, id: KR5e0054_krp_003-bkkind111}
   - {type: variant, offset: 3590, length: 7, content: 贈老王先生二首, CK-KZ-jye: ''}
   - {type: punctuation, offset: 3595, content: (, id: KR5e0054_krp_003-bkkpn25}
+  - {type: voice, offset: 3595, length: 2, name: note, id: n11}
   - {type: punctuation, offset: 3597, content: ), id: KR5e0054_krp_003-bkkpn26}
   - {type: 'kr:newline', offset: 3597, content: '
 
@@ -2332,6 +2343,7 @@ markers:
   - {type: indent, offset: 3629, content: 　　　, id: KR5e0054_krp_003-bkkind112}
   - {type: variant, offset: 3629, length: 4, content: 得道二首, CK-KZ-jye: ''}
   - {type: punctuation, offset: 3631, content: (, id: KR5e0054_krp_003-bkkpn27}
+  - {type: voice, offset: 3631, length: 2, name: note, id: n12}
   - {type: punctuation, offset: 3633, content: ), id: KR5e0054_krp_003-bkkpn28}
   - {type: 'kr:newline', offset: 3633, content: '
 
@@ -2411,6 +2423,7 @@ markers:
   - {type: variant, offset: 3752, length: 7, content: 姜哥問住菴三首, CK-KZ-jye: ''}
   - {type: substitution, offset: 3752, original: 姜, replacement: 薑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16998}}
   - {type: punctuation, offset: 3757, content: (, id: KR5e0054_krp_003-bkkpn29}
+  - {type: voice, offset: 3757, length: 2, name: note, id: n13}
   - {type: punctuation, offset: 3759, content: ), id: KR5e0054_krp_003-bkkpn30}
   - {type: 'kr:newline', offset: 3759, content: '
 
@@ -2442,6 +2455,7 @@ markers:
   - {type: indent, offset: 3807, content: 　　　, id: KR5e0054_krp_003-bkkind118}
   - {type: variant, offset: 3807, length: 8, content: 贈濱州李四郎七首, CK-KZ-jye: ''}
   - {type: punctuation, offset: 3813, content: (, id: KR5e0054_krp_003-bkkpn31}
+  - {type: voice, offset: 3813, length: 2, name: note, id: n14}
   - {type: punctuation, offset: 3815, content: ), id: KR5e0054_krp_003-bkkpn32}
   - {type: 'kr:newline', offset: 3815, content: '
 
@@ -2816,6 +2830,7 @@ markers:
   - {type: indent, offset: 4624, content: 　　　, id: KR5e0054_krp_003-bkkind123}
   - {type: variant, offset: 4624, length: 11, content: 普救歌和丹陽韻攢三拆字, CK-KZ-jye: ''}
   - {type: punctuation, offset: 4631, content: (, id: KR5e0054_krp_003-bkkpn33}
+  - {type: voice, offset: 4631, length: 4, name: note, id: n15}
   - {type: punctuation, offset: 4635, content: ), id: KR5e0054_krp_003-bkkpn34}
   - {type: 'kr:newline', offset: 4635, content: '
 
@@ -3420,6 +3435,7 @@ markers:
   - {type: variant, offset: 5886, length: 1, content: 絶, CK-KZ-jye: 絕}
   - {type: variant, offset: 5886, length: 1, content: 絶, YP-C: 絕}
   - {type: punctuation, offset: 5891, content: (, id: KR5e0054_krp_003-bkkpn35}
+  - {type: voice, offset: 5891, length: 8, name: note, id: n16}
   - {type: punctuation, offset: 5895, content: /, id: KR5e0054_krp_003-bkkpn36}
   - {type: punctuation, offset: 5899, content: ), id: KR5e0054_krp_003-bkkpn37}
   - {type: 'kr:newline', offset: 5900, content: '
@@ -3740,4 +3756,4 @@ markers:
 
       ', id: KR5e0054_krp_003-bkkkrnewl615}
   back: []
-hash: sha256:4811a3f306cb830a39d32ff97c2325e90ac6f5444ef3f677f02852fe7984e093
+hash: sha256:814b20033de98d4b5d5f69f5b7fe9b4bde73484fc6bcf7faed0abebbb09df749

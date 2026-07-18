@@ -1047,17 +1047,21 @@ markers:
       ', id: KR5e0054_CK-KZ-jye_003-bkkkrnewl246}
   - {type: line-break, offset: 2698, content: '', id: KR5e0054_CK-KZ_01p072a06}
   - {type: punctuation, offset: 2704, content: (, id: KR5e0054_CK-KZ-jye_003-bkkpn1}
+  - {type: voice, offset: 2704, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 2706, content: ), id: KR5e0054_CK-KZ-jye_003-bkkpn2}
   - {type: punctuation, offset: 2712, content: (, id: KR5e0054_CK-KZ-jye_003-bkkpn3}
+  - {type: voice, offset: 2712, length: 2, name: note, id: n2}
   - {type: punctuation, offset: 2714, content: ), id: KR5e0054_CK-KZ-jye_003-bkkpn4}
   - {type: line-break, offset: 2717, content: '', id: KR5e0054_CK-KZ_01p072a07}
   - {type: punctuation, offset: 2720, content: (, id: KR5e0054_CK-KZ-jye_003-bkkpn5}
+  - {type: voice, offset: 2720, length: 2, name: note, id: n3}
   - {type: punctuation, offset: 2722, content: ), id: KR5e0054_CK-KZ-jye_003-bkkpn6}
   - {type: 'kr:newline', offset: 2725, content: '
 
       ', id: KR5e0054_CK-KZ-jye_003-bkkkrnewl247}
   - {type: line-break, offset: 2725, content: '', id: KR5e0054_CK-KZ_01p072a08}
   - {type: punctuation, offset: 2728, content: (, id: KR5e0054_CK-KZ-jye_003-bkkpn7}
+  - {type: voice, offset: 2728, length: 2, name: note, id: n4}
   - {type: punctuation, offset: 2730, content: ), id: KR5e0054_CK-KZ-jye_003-bkkpn8}
   - {type: 'kr:newline', offset: 2730, content: '
 
@@ -1803,6 +1807,7 @@ markers:
       ', id: KR5e0054_CK-KZ-jye_003-bkkkrnewl411}
   - {type: line-break, offset: 5249, content: '', id: KR5e0054_CK-KZ_01p079b11}
   - {type: punctuation, offset: 5261, content: (, id: KR5e0054_CK-KZ-jye_003-bkkpn9}
+  - {type: voice, offset: 5261, length: 8, name: note, id: n5}
   - {type: punctuation, offset: 5269, content: ), id: KR5e0054_CK-KZ-jye_003-bkkpn10}
   - {type: line-break, offset: 5270, content: '', id: KR5e0054_CK-KZ_01p079b12}
   - {type: 'kr:newline', offset: 5277, content: '
@@ -1989,4 +1994,4 @@ markers:
 
       ', id: KR5e0054_CK-KZ-jye_003-bkkkrnewl449}
   back: []
-hash: sha256:a2bb4b626ee387fd2400b3ebf561bb8b16597f9417813a98ba44496fd5a40e16
+hash: sha256:88c6b09037b6c53c6ba720f2885ca57bca15720cb45ecbb4410cdd012a8c34da

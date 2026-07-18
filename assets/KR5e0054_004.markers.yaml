@@ -240,6 +240,7 @@ markers:
   - {type: indent, offset: 473, content: 　　　, id: KR5e0054_krp_004-bkkind15}
   - {type: variant, offset: 473, length: 6, content: 贈盧宣武二首, CK-KZ-jye: ''}
   - {type: punctuation, offset: 477, content: (, id: KR5e0054_krp_004-bkkpn1}
+  - {type: voice, offset: 477, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 479, content: ), id: KR5e0054_krp_004-bkkpn2}
   - {type: 'kr:newline', offset: 479, content: '
 
@@ -598,6 +599,7 @@ markers:
   - {type: variant, offset: 1220, length: 1, content: 黄, YP-C: 黃}
   - {type: substitution, offset: 1220, original: 黄, replacement: 黃, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20825}}
   - {type: punctuation, offset: 1227, content: (, id: KR5e0054_krp_004-bkkpn3}
+  - {type: voice, offset: 1227, length: 2, name: note, id: n2}
   - {type: punctuation, offset: 1228, content: /, id: KR5e0054_krp_004-bkkpn4}
   - {type: punctuation, offset: 1229, content: ), id: KR5e0054_krp_004-bkkpn5}
   - {type: 'kr:newline', offset: 1229, content: '
@@ -1662,6 +1664,7 @@ markers:
   - {type: indent, offset: 3394, content: 　　　, id: KR5e0054_krp_004-bkkind51}
   - {type: variant, offset: 3394, length: 6, content: 贈衆道友二首, CK-KZ-jye: ''}
   - {type: punctuation, offset: 3398, content: (, id: KR5e0054_krp_004-bkkpn6}
+  - {type: voice, offset: 3398, length: 2, name: note, id: n3}
   - {type: punctuation, offset: 3400, content: ), id: KR5e0054_krp_004-bkkpn7}
   - {type: 'kr:newline', offset: 3400, content: '
 
@@ -1884,6 +1887,7 @@ markers:
   - {type: indent, offset: 3876, content: 　　　, id: KR5e0054_krp_004-bkkind57}
   - {type: variant, offset: 3876, length: 7, content: 文登丹霞觀二首, CK-KZ-jye: ''}
   - {type: punctuation, offset: 3881, content: (, id: KR5e0054_krp_004-bkkpn8}
+  - {type: voice, offset: 3881, length: 2, name: note, id: n4}
   - {type: punctuation, offset: 3883, content: ), id: KR5e0054_krp_004-bkkpn9}
   - {type: 'kr:newline', offset: 3883, content: '
 
@@ -2356,6 +2360,7 @@ markers:
   - {type: line-break, offset: 4807, content: '', id: KR5e0054_HFL_004-018a09}
   - {type: indent, offset: 4807, content: 　　　, id: KR5e0054_krp_004-bkkind71}
   - {type: punctuation, offset: 4810, content: (, id: KR5e0054_krp_004-bkkpn10}
+  - {type: voice, offset: 4810, length: 2, name: note, id: n5}
   - {type: punctuation, offset: 4812, content: ), id: KR5e0054_krp_004-bkkpn11}
   - {type: 'kr:newline', offset: 4812, content: '
 
@@ -2851,6 +2856,7 @@ markers:
       ', id: KR5e0054_krp_004-bkkkrnewl464}
   - {type: line-break, offset: 5795, content: '', id: KR5e0054_HFL_004-022a03}
   - {type: punctuation, offset: 5811, content: (, id: KR5e0054_krp_004-bkkpn12}
+  - {type: voice, offset: 5811, length: 2, name: note, id: n6}
   - {type: punctuation, offset: 5812, content: /, id: KR5e0054_krp_004-bkkpn13}
   - {type: punctuation, offset: 5813, content: ), id: KR5e0054_krp_004-bkkpn14}
   - {type: 'kr:newline', offset: 5813, content: '
@@ -3019,6 +3025,7 @@ markers:
   - {type: indent, offset: 6132, content: 　　　, id: KR5e0054_krp_004-bkkind85}
   - {type: variant, offset: 6132, length: 7, content: 謝公主惠香二首, CK-KZ-jye: ''}
   - {type: punctuation, offset: 6137, content: (, id: KR5e0054_krp_004-bkkpn15}
+  - {type: voice, offset: 6137, length: 2, name: note, id: n7}
   - {type: punctuation, offset: 6139, content: ), id: KR5e0054_krp_004-bkkpn16}
   - {type: 'kr:newline', offset: 6139, content: '
 
@@ -3514,6 +3521,7 @@ markers:
   - {type: variant, offset: 7150, length: 5, content: 勸修鍊三首, CK-KZ-jye: ''}
   - {type: page-break, offset: 7150, content: '', id: KR5e0054_SJB_004-250688c, image: sjb/25/250688c.png}
   - {type: punctuation, offset: 7153, content: (, id: KR5e0054_krp_004-bkkpn17}
+  - {type: voice, offset: 7153, length: 2, name: note, id: n8}
   - {type: punctuation, offset: 7155, content: ), id: KR5e0054_krp_004-bkkpn18}
   - {type: 'kr:newline', offset: 7155, content: '
 
@@ -3858,4 +3866,4 @@ markers:
 
       ', id: KR5e0054_krp_004-bkkkrnewl637}
   back: []
-hash: sha256:33b2170e0b0116f4d459e57f39713e164235fc8ade36f8557cc0ebd41ae7776c
+hash: sha256:d61e2cac65887c95fab00544beb878e007b3ccd499c664ce2bc0817c19b5e4bf
